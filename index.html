@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sultan Kabos Restaurant Booking</title>
+  <link rel="stylesheet" href="Style.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <h1 style="font-size: 500%;"> Sultan Kabos Restaurant</h1>
+    <p>Authentic Taste , unforgettable experience</p>
+    <p>Book your table between <b>6:00 PM - 10:00 PM</b></p>
+  </header>
+  <main>
+    <form id="bookingForm">
+      <div class="form-group">
+        <label for="name"><i class="name"></i> Full Name:</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email"><i class="email"></i> Email:</label>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="contact"><i class="phone"></i> Contact Number:</label>
+        <input type="tel" id="contact" name="contact" placeholder="10-digit number" pattern="[0-9]{10}" required>
+      </div>
+
+      <div class="form-group">
+        <label for="date"><i class="date"></i> Date:</label>
+        <input type="date" id="date" name="date" required>
+      </div>
+
+      <div class="form-group">
+        <label for="time"><i class="time"></i> Time:</label>
+        <select id="time" name="time" required></select>
+        <p class="peak-hour">Peak Hour: 8:00 PM - 9:00 PM</p>
+      </div>
+
+      <fieldset class="tables-section">
+        <legend>Select Tables (Online quota only, max 16 seats):</legend>
+        <div class="tables-grid">
+          <label class="table-card">
+            <input type="checkbox" name="table" value="T1" data-seats="6" data-price="2000">
+            <img src="https://th.bing.com/th/id/R.8cacef346437b8ea4fdd9ca2516c1c1c?rik=Cgoo6x5dwXFq2Q&riu=http%3a%2f%2f5.imimg.com%2fdata5%2fSELLER%2fDefault%2f2024%2f3%2f397267274%2fON%2fOH%2fDH%2f21155152%2fdining-set-1000x1000.jpeg&ehk=NUTHwRhpWgzeaq0787sXW38rRx6p0gVlVhD958RMHRc%3d&risl=&pid=ImgRaw&r=0" alt="6-seater">
+            <span>Table No:1 (6-seater) - ₹2000</span>
+          </label>
+
+          <label class="table-card">
+            <input type="checkbox" name="table" value="T2" data-seats="4" data-price="1500">
+            <img src="https://3dzip.org/wp-content/uploads/2023/02/4726.-Free-3D-Dining-Table-And-Chair-Model-Download-scaled.jpg" alt="4-seater">
+            <span>Table No:2 (4-seater) - ₹1500</span>
+          </label>
+
+          <label class="table-card">
+            <input type="checkbox" name="table" value="T3" data-seats="4" data-price="1500">
+            <img src="https://3dzip.org/wp-content/uploads/2023/02/4726.-Free-3D-Dining-Table-And-Chair-Model-Download-scaled.jpg" alt="4-seater">
+            <span>Table No:3 (4-seater) - ₹1500</span>
+          </label>
+
+          <label class="table-card">
+            <input type="checkbox" name="table" value="T4" data-seats="2" data-price="800">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.fGifdsxp8c2brfIrhJmIKgHaFj?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" alt="2-seater">
+            <span>Table No:4 (2-seater) - ₹800</span>
+          </label>
+        </div>
+        <div class="duration-section">
+          <label for="duration"><b>Select Duration:</b></label>
+          <select id="duration" name="duration">
+            <option value="45">60 mins</option>
+          </select>
+        </div>
+
+        <p id="seatCounter">Seats selected: 0 / 16</p>
+      </fieldset>
+
+      <button type="submit"><i class="fas fa-check"></i> Book Now</button>
+    </form>
+
+    <div id="confirmation"></div>
+  </main>
+
+  <script src="logic.js"></script><footer>
+    <div class="footer-content">
+      <p><i class="fas fa-map-marker-alt"></i> 123 Anna Road, Foodie City, Tamil Nadu</p>
+      <p><i class="fas fa-phone"></i> +91 9898989090</p>
+      <p><i class="fas fa-envelope"></i> info@sultankabos.com</p>
+    </div>
+  </footer>
+</body>
+</html>

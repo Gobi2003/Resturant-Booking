@@ -1,0 +1,162 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-image: "https://www.bing.com/images/search?view=detailV2&ccid=HU8FQOvI&id=F99EABBCC194602BD9B5273F3B8CC6BB04BEED5D&thid=OIP.HU8FQOvItRJz5o-ECKRiGQHaFj&mediaurl=https%3a%2f%2fwallpaperaccess.com%2ffull%2f3692651.jpg&exph=1200&expw=1600&q=restuarant+background&FORM=IRPRST&ck=70BCFBEFC4BAF853B18985CDFC2DE5CA&selectedIndex=7&itb=0";
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: red;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 20rem;
+  font-family: sans-serif;
+}
+
+header p {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+  display: block;
+}
+
+.form-group input,
+form select {
+  width: 100%;
+  padding: 0.5rem 0.7rem;
+  border-radius: 6px;
+  border: 1px solid whitesmoke;
+  font-size: 1rem;
+}
+.tables-section {
+  border: 1px solid whitesmoke;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.tables-section legend {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.tables-grid {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.table-card {
+  border: 1px solid white;
+  border-radius: 10px;
+  padding: 0.5rem;
+  text-align: center;
+  width: 150px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  background-color: white;
+}
+
+.table-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 0.3rem;
+}
+
+.table-card span {
+  font-weight: bold;
+  display: block;
+}
+
+.duration-section {
+  margin-top: 1rem;
+}
+
+.duration-section select {
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  border: 1px solid white;
+  font-size: 1rem;
+}
+
+.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+button {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #e55b50;
+}
+
+#confirmation {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 1px solid #28a745;
+  border-radius: 8px;
+  background-color: #d4edda;
+  color: #155724;
+  display: none;
+}
+.peak-hour {
+  color: #d9534f;
+  font-weight: bold;
+  margin-top: 0.3rem;
+  font-size: 0.9rem;
+}
+footer {
+  background-color: red;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+footer p {
+  margin: 0.3rem 0;
+}
+
+footer i {
+  margin-right: 0.3rem;
+}
+
+
